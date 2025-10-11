@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-white: hsl(0, 0%, 98%);
+
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+
+    --font-size-preset-1: 4rem; /* 64px */
+    --font-size-preset-2: 2.5rem; /* 40px */
+    --font-size-preset-3: 1rem; /* 16px */
+    --font-size-preset-4: 1.125rem; /* 18px */
+    --font-size-preset-5: 1rem; /* 16px */
+
+}
