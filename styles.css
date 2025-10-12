@@ -177,3 +177,20 @@ button {
     align-items: center;
     justify-content: center;
 }
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-64);
+}
+
+.image-collage {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-16);
+}
+
+.image-collage img {
+    height: 144px;
+    border-radius: 0.5rem;
+}
