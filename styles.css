@@ -28,6 +28,9 @@
     --font-size-preset-3: 1rem; /* 16px */
     --font-size-preset-4: 1.125rem; /* 18px */
     --font-size-preset-5: 1rem; /* 16px */
+    --font-size-preset-6: 0.875rem; /* 14px */
+    --font-size-preset-7: 0.75rem; /* 12px */
+    --font-size-preset-8: 2rem; /* 32px */
 
     --spacing-4: 0.25rem; /* 4px */
     --spacing-8: 0.5rem; /* 8px */
@@ -193,4 +196,45 @@ button {
 .image-collage img {
     height: 144px;
     border-radius: 0.5rem;
+}
+
+.main-content-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-32);
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-16);
+}
+
+.overline {
+    font-size: var(--font-size-preset-7);
+    font-weight: var(--font-weight-black);
+    color: var(--color-cyan-600);
+    line-height: 110%;
+    letter-spacing: 0.25rem;
+    text-align: center;
+}
+
+.main-content-text h2 {
+    font-size: var(--font-size-preset-8);
+    font-weight: var(--font-weight-black);
+    color: var(--color-slate-900);
+    line-height: 110%;
+    text-align: center;
+}
+
+.main-content-text p {
+    font-size: var(--font-size-preset-3);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-slate-600);
+    line-height: 150%;
+    text-align: center;
 }
