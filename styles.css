@@ -137,6 +137,10 @@ button {
     background-color: var(--color-cyan-600);
 }
 
+.version {
+    color: var(--color-cyan-300);
+}
+
 .button__purple {
     background-color: var(--color-purple-600);
 }
