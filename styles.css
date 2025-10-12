@@ -7,10 +7,21 @@
 }
 
 :root {
+    /* Colors */
+    --color-cyan-600: hsl(192, 37%, 48%);
+    --color-cyan-300: hsl(192, 90%, 77%);
+
+    --color-purple-600: hsl(268, 34%, 53%);
+    --color-purple-300: hsl(268, 100%, 86%);
+
+    --color-slate-900: hsl(240, 21%, 20%);
+    --color-slate-600: hsl(240, 10%, 57%);
+    --color-slate-300: hsl(240, 18%, 85%);
+
     --color-white: hsl(0, 0%, 98%);
 
     --font-weight-medium: 500;
-    --font-weight-semibold: 600;
+    --font-weight-black: 900;
 
     --font-size-preset-1: 4rem; /* 64px */
     --font-size-preset-2: 2.5rem; /* 40px */
@@ -36,11 +47,11 @@
 body {
     font-family: 'Red Hat Display', sans-serif;
     line-height: 110%;
+    font-weight: var(--font-weight-black);
     background-color: var(--color-white);
     display: flex;
     flex-direction: column;
     height: 100vh;
-    width: 375px;
     align-items: center;
 }
 
@@ -49,10 +60,56 @@ main {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    width: 375px;
 }
 
 .nav {
     padding-top: var(--spacing-48);
     display: flex;
     justify-content: center;
+}
+
+.hero {
+    padding: var(--spacing-64) var(--spacing-32) var(--spacing-32);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-48);
+    max-width: 375px;
+}
+
+.combined-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 160px;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-24);
+}
+
+h1 {
+    font-size: var(--font-size-preset-2);
+    color: var(--color-slate-900);
+    text-align: center;
+}
+
+.text-content p {
+    font-size: var(--font-size-preset-3);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-slate-600);
+    line-height: 150%;
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-16);
 }
