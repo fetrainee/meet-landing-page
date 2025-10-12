@@ -83,7 +83,14 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 160px;
+    height: 10rem;
+    gap: var(--spacing-16);
+}
+
+.combined-images img {
+    height: 100%;
+    width: auto;
+    overflow: hidden;
 }
 
 .text-content {
@@ -97,6 +104,7 @@ main {
 h1 {
     font-size: var(--font-size-preset-2);
     color: var(--color-slate-900);
+    line-height: 110%;
     text-align: center;
 }
 
