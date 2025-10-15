@@ -179,6 +179,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: var(--color-white);
 }
 
 .main-content {
@@ -237,4 +238,46 @@ button {
     color: var(--color-slate-600);
     line-height: 150%;
     text-align: center;
+}
+
+.cta-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-64) var(--spacing-32);
+    background-image: linear-gradient(
+            hsl(195, 37%, 48%, 0.8),
+            hsl(195, 37%, 48%, 0.8)
+    ), url('./assets/mobile/image-footer.jpg');
+    margin-top: -28px;
+    background-size: cover;
+    background-position: center;
+}
+
+.cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-24);
+}
+
+.cta-content h2 {
+    font-size: var(--font-size-preset-8);
+    font-weight: var(--font-weight-black);
+    color: var(--color-white);
+    line-height: 110%;
+    text-align: center;
+}
+
+.cta-content p {
+    font-size: var(--font-size-preset-3);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-white);
+    line-height: 150%;
+    text-align: center;
+}
+
+.cta-content span {
+    color: var(--color-purple-300);
 }
