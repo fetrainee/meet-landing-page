@@ -25,12 +25,11 @@
 
     --font-size-preset-1: 4rem; /* 64px */
     --font-size-preset-2: 2.5rem; /* 40px */
-    --font-size-preset-3: 1rem; /* 16px */
+    --font-size-preset-3: 2rem; /* 32px */
     --font-size-preset-4: 1.125rem; /* 18px */
     --font-size-preset-5: 1rem; /* 16px */
     --font-size-preset-6: 0.875rem; /* 14px */
     --font-size-preset-7: 0.75rem; /* 12px */
-    --font-size-preset-8: 2rem; /* 32px */
 
     --spacing-4: 0.25rem; /* 4px */
     --spacing-8: 0.5rem; /* 8px */
@@ -112,7 +111,7 @@ h1 {
 }
 
 h2 {
-    font-size: var(--font-size-preset-8);
+    font-size: var(--font-size-preset-3);
     font-weight: var(--font-weight-black);
     color: var(--color-slate-900);
     line-height: 110%;
@@ -120,7 +119,7 @@ h2 {
 }
 
 .text-content p {
-    font-size: var(--font-size-preset-3);
+    font-size: var(--font-size-preset-5);
     font-weight: var(--font-weight-medium);
     color: var(--color-slate-600);
     line-height: 150%;
@@ -139,7 +138,7 @@ button {
     border: none;
     border-radius: 29px;
     padding: var(--spacing-16) var(--spacing-40);
-    font-size: var(--font-size-preset-3);
+    font-size: var(--font-size-preset-5);
     font-weight: var(--font-weight-black);
     cursor: pointer;
     color: var(--color-white);
@@ -176,7 +175,7 @@ button {
 }
 
 .section-number-text {
-    font-size: var(--font-size-preset-3);
+    font-size: var(--font-size-preset-5);
     font-weight: var(--font-weight-black);
     color: var(--color-slate-600);
     width: 3.5rem;
@@ -237,7 +236,7 @@ button {
 }
 
 .main-content-text p {
-    font-size: var(--font-size-preset-3);
+    font-size: var(--font-size-preset-5);
     font-weight: var(--font-weight-medium);
     color: var(--color-slate-600);
     line-height: 150%;
@@ -271,7 +270,7 @@ button {
 }
 
 .cta-content p {
-    font-size: var(--font-size-preset-3);
+    font-size: var(--font-size-preset-5);
     font-weight: var(--font-weight-medium);
     color: var(--color-white);
     line-height: 150%;
