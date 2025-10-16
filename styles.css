@@ -111,6 +111,14 @@ h1 {
     text-align: center;
 }
 
+h2 {
+    font-size: var(--font-size-preset-8);
+    font-weight: var(--font-weight-black);
+    color: var(--color-slate-900);
+    line-height: 110%;
+    text-align: center;
+}
+
 .text-content p {
     font-size: var(--font-size-preset-3);
     font-weight: var(--font-weight-medium);
@@ -225,11 +233,7 @@ button {
 }
 
 .main-content-text h2 {
-    font-size: var(--font-size-preset-8);
-    font-weight: var(--font-weight-black);
     color: var(--color-slate-900);
-    line-height: 110%;
-    text-align: center;
 }
 
 .main-content-text p {
@@ -263,11 +267,7 @@ button {
 }
 
 .cta-content h2 {
-    font-size: var(--font-size-preset-8);
-    font-weight: var(--font-weight-black);
     color: var(--color-white);
-    line-height: 110%;
-    text-align: center;
 }
 
 .cta-content p {
