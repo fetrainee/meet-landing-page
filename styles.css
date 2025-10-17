@@ -330,4 +330,12 @@ button {
         max-width: 504px;
         margin: 0 auto;
     }
+
+    .cta {
+        width: 100%;
+    }
+
+    .cta-content {
+        max-width: 504px;
+    }
 }
