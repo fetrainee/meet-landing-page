@@ -281,3 +281,48 @@ button {
 .cta-content span {
     color: var(--color-purple-300);
 }
+
+@media (min-width: 768px) {
+    main {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .hero {
+        gap: var(--spacing-72);
+        min-width: 100%;
+    }
+
+    .combined-images {
+        height: 303px;
+    }
+
+    .text-content {
+        max-width: 448px;
+    }
+
+    .buttons {
+        flex-direction: row;
+    }
+
+    .image-collage {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-24);
+    }
+
+    .image-collage img {
+        height: 10rem;
+        width: 100%;
+    }
+
+    .overline {
+        font-size: var(--font-size-preset-6);
+    }
+
+    .main-content-text {
+        max-width: 504px;
+    }
+}
