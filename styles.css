@@ -291,6 +291,10 @@ button {
         font-size: 48px;
     }
 
+    h2 {
+        font-size: 36px;
+    }
+
     .hero {
         gap: var(--spacing-72);
         min-width: 100%;
@@ -324,5 +328,6 @@ button {
 
     .main-content-text {
         max-width: 504px;
+        margin: 0 auto;
     }
 }
