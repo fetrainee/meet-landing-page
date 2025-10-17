@@ -339,3 +339,35 @@ button {
         max-width: 504px;
     }
 }
+
+@media (min-width: 1440px) {
+    .hero {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        grid-template-areas: "left center right";
+        align-items: center;
+        gap: var(--spacing-32);
+    }
+
+    .image-hero-left {
+        grid-area: left;
+    }
+
+    .text-content {
+        grid-area: center;
+        gap: var(--spacing-32);
+    }
+
+    .image-hero-right {
+        grid-area: right;
+    }
+
+    .combined-images {
+        display: contents;
+    }
+
+    .combined-images img {
+        height: auto;
+        max-height: 360px;
+    }
+}
